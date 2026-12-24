@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Your First Week, Clearly Mapped: Corporate Onboarding Work Sample by Christopher Palasz</title>
+<meta name="description" content="A fictional corporate onboarding work sample by Christopher Palasz, demonstrating scenario-based learning, performance support and a printable job aid.">
+<link rel="canonical" href="https://chrispalasz.github.io/work-sample/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corporate Onboarding Work Sample | Christopher Palasz">
+<meta property="og:description" content="Four interactive lessons, a scenario-based knowledge check and a printable job aid for a fictional new-hire onboarding program.">
+<meta property="og:url" content="https://chrispalasz.github.io/work-sample/">
+<meta property="og:image" content="https://chrispalasz.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#edf0f3; --surface:#ffffff; --surface2:#f4f6f8; --ink:#14212e; --muted:#526272;
+  --line:#d3dbe2; --navy:#102c47; --navy2:#173c5f; --on-navy:#f2f6fa; --on-navy-muted:#b9c9d8;
+  --teal:#0d666b; --teal-soft:#e0eeee; --amber:#b96f0e; --amber-soft:#f8ecd9;
+  --good:#176b45; --good-soft:#e2f0e7; --bad:#a33b2e; --bad-soft:#f7e6e2;
+  --shadow:0 18px 45px rgba(16,44,71,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0c141c; --surface:#14202b; --surface2:#182633; --ink:#eaf0f5; --muted:#a9b9c7;
+    --line:#2a3a49; --navy:#0f2a44; --navy2:#173a5c; --on-navy:#f2f6fa; --on-navy-muted:#b9c9d8;
+    --teal:#5cc7c4; --teal-soft:#16363a; --amber:#eba94f; --amber-soft:#382a15;
+    --good:#72c99a; --good-soft:#173528; --bad:#ef9a8c; --bad-soft:#3a211d;
+    --shadow:0 18px 45px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--teal)}
+button{font:inherit;cursor:pointer;min-height:44px}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.015em}
+p{margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;min-height:60px;flex-wrap:wrap;padding-block:6px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px;min-height:44px}
+.brand .mark{width:32px;height:32px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Serif",serif;font-size:15px;border-radius:6px;flex:none}
+nav .links{display:flex;gap:2px;flex-wrap:wrap}
+nav .links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500;padding:10px 11px;border-radius:7px;display:inline-flex;align-items:center;min-height:40px}
+nav .links a:hover{color:var(--ink);background:var(--surface2)}
+
+/* hero */
+.hero{background:var(--navy);color:var(--on-navy);position:relative;overflow:hidden}
+.hero::after{display:none}
+.hero .wrap{position:relative;z-index:1;padding:64px 0 0}
+.sample-tag{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px 6px 8px;font-size:.82rem;font-weight:600}
+.sample-tag b{background:#eba94f;color:#231603;border-radius:999px;padding:2px 10px;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase}
+.hero h1{font-family:"IBM Plex Serif",serif;font-weight:500;font-size:clamp(2.4rem,6vw,4.4rem);max-width:13ch;margin:26px 0 20px}
+.hero h1 em{font-style:normal;color:#7fd1ce}
+.hero .lede{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--on-navy-muted);max-width:62ch}
+.hero .lede strong{color:var(--on-navy)}
+.honesty{margin-top:26px;max-width:72ch;border-left:3px solid #eba94f;padding:4px 0 4px 16px;color:var(--on-navy-muted);font-size:.96rem}
+.honesty strong{color:var(--on-navy)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:8px;border:1px solid transparent;font-weight:600;text-decoration:none;font-size:.96rem;transition:background .15s,border-color .15s}
+.btn-solid{background:#eba94f;color:#231603}
+.btn-solid:hover{background:#f2ba6d}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:var(--on-navy)}
+.btn-ghost:hover{border-color:#fff}
+.meta{margin-top:52px;border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:repeat(4,1fr)}
+.meta div{padding:20px 22px 26px 0}
+.meta div+div{padding-left:22px;border-left:1px solid rgba(255,255,255,.18)}
+.meta dt{font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--on-navy-muted);font-weight:600}
+.meta dd{margin:6px 0 0;font-weight:600;font-size:.98rem;line-height:1.4}
+
+/* sections */
+section{padding:72px 0 8px}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:baseline;margin-bottom:30px}
+.sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--teal);font-size:.9rem;font-weight:500}
+.sec-head h2{font-family:"IBM Plex Serif",serif;font-weight:500;font-size:clamp(1.7rem,3.6vw,2.4rem)}
+.sec-head p{color:var(--muted);max-width:68ch;margin-top:10px}
+
+.case{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:30px}
+.panel h3{font-size:1.05rem;margin-bottom:12px}
+.panel p{color:var(--muted)}
+.panel p+p{margin-top:12px}
+.panel p strong{color:var(--ink)}
+.decisions{display:grid;gap:0;padding:8px 30px}
+.decision{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.decision:last-child{border-bottom:0}
+.decision .n{font-family:"IBM Plex Mono",monospace;color:var(--teal);font-weight:500;padding-top:2px}
+.decision h3{margin-bottom:5px;font-size:1rem}
+.decision p{font-size:.94rem}
+
+/* transfer table */
+.transfer{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.transfer-head,.transfer-row{display:grid;grid-template-columns:1fr 44px 1fr;align-items:center}
+.transfer-head{background:var(--navy);color:var(--on-navy);font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.transfer-head div{padding:14px 24px}
+.transfer-row{border-top:1px solid var(--line)}
+.transfer-row:first-of-type{border-top:0}
+.transfer-row>div{padding:18px 24px;font-size:.95rem}
+.transfer-row .from{color:var(--muted)}
+.transfer-row .from strong{color:var(--ink);display:block}
+.transfer-row .arrow{text-align:center;color:var(--teal);font-size:1.1rem;padding:0}
+.transfer-row .to strong{display:block}
+
+/* objectives */
+.objectives{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:obj}
+.obj{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:10px;padding:20px}
+.obj::before{counter-increment:obj;content:"0" counter(obj);font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--teal);font-weight:500}
+.obj p{margin-top:10px;font-size:.93rem;line-height:1.55}
+.obj p strong{display:block;font-size:.98rem;margin-bottom:3px}
+
+/* module player */
+.player{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.player-bar{background:var(--navy);color:var(--on-navy);padding:18px 26px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.player-bar .co{font-weight:700}
+.player-bar .co span{color:var(--on-navy-muted);font-weight:400}
+.player-bar .fict{margin-left:auto;font-size:.78rem;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 12px;color:var(--on-navy-muted)}
+.player-body{display:grid;grid-template-columns:290px 1fr;min-height:520px}
+.lessons{border-right:1px solid var(--line);background:var(--surface2);padding:18px 14px;display:flex;flex-direction:column;gap:6px}
+.lessons .lab{font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:4px 12px 10px}
+.lesson-btn{text-align:left;background:transparent;border:1px solid transparent;border-radius:10px;padding:13px 14px;color:var(--ink);display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;width:100%}
+.lesson-btn .ln{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted);border:1px solid var(--line);border-radius:50%;width:30px;height:30px;display:grid;place-items:center;background:var(--surface)}
+.lesson-btn strong{display:block;font-size:.95rem;line-height:1.35}
+.lesson-btn small{color:var(--muted);font-size:.8rem}
+.lesson-btn:hover{background:var(--surface)}
+.lesson-btn[aria-selected="true"]{background:var(--surface);border-color:var(--line);box-shadow:0 4px 14px rgba(16,44,71,.07)}
+.lesson-btn[aria-selected="true"] .ln{background:var(--teal);border-color:var(--teal);color:#fff}
+@media (prefers-color-scheme:dark){.lesson-btn[aria-selected="true"] .ln{color:#07292b}}
+.lesson-pane{padding:34px 38px 30px}
+.lesson-pane[hidden]{display:none}
+.day{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--teal);font-weight:500;letter-spacing:.05em}
+.lesson-pane h3{font-family:"IBM Plex Serif",serif;font-weight:500;font-size:1.65rem;margin:8px 0 10px}
+.goal{color:var(--muted);max-width:60ch}
+.goal strong{color:var(--ink)}
+.check{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0}
+.check li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:.96rem}
+.check li::before{content:"";width:18px;height:18px;border:1.5px solid var(--teal);border-radius:0;margin-top:3px;background:transparent}
+.check strong{display:block}
+.check span{color:var(--muted);font-size:.9rem}
+.callout{margin-top:24px;background:var(--amber-soft);border-radius:10px;padding:18px 20px;font-size:.94rem}
+.callout strong{display:block;margin-bottom:3px}
+.callout.teal{background:var(--teal-soft)}
+.prompt{font-family:"IBM Plex Serif",serif;font-size:1.05rem}
+.player-foot{display:flex;align-items:center;gap:14px;padding:16px 26px;border-top:1px solid var(--line);flex-wrap:wrap}
+.progress{flex:1;min-width:140px;height:6px;background:var(--surface2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--teal);width:25%;transition:width .3s}
+.player-foot .count{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted)}
+.pbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:10px 18px;font-weight:600}
+.pbtn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+.pbtn:disabled{opacity:.4;cursor:default}
+
+/* workflow inside lesson 3 */
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:24px}
+.flow div{background:var(--surface2);border:1px solid var(--line);border-radius:9px;padding:14px 12px;font-size:.84rem;line-height:1.45;position:relative}
+.flow b{display:block;font-size:.9rem;margin-bottom:4px}
+.flow .fn{font-family:"IBM Plex Mono",monospace;color:var(--teal);font-size:.75rem}
+
+/* quiz */
+.scenario{background:var(--navy);color:var(--on-navy);border-radius:14px;padding:30px 34px;margin-bottom:22px}
+.scenario .day{color:#7fd1ce}
+.scenario p{margin-top:10px;max-width:74ch;color:var(--on-navy-muted)}
+.scenario p strong{color:var(--on-navy)}
+.quiz{display:grid;gap:18px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px 30px}
+.q .qn{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--teal)}
+.q h3{font-size:1.12rem;margin:8px 0 18px;max-width:62ch;line-height:1.4}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:15px 18px;color:var(--ink);display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;line-height:1.5}
+.opt .k{font-family:"IBM Plex Mono",monospace;font-size:.82rem;border:1px solid var(--line);background:var(--surface);border-radius:50%;width:28px;height:28px;display:grid;place-items:center}
+.opt:hover:not(:disabled){border-color:var(--teal)}
+.opt:disabled{cursor:default;opacity:.75}
+.opt.correct{background:var(--good-soft);border-color:var(--good);opacity:1}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad);opacity:1}
+.feedback{margin-top:16px;border-radius:10px;padding:16px 18px;font-size:.94rem;display:none}
+.feedback.show{display:block}
+.feedback.good{background:var(--good-soft)}
+.feedback.bad{background:var(--bad-soft)}
+.feedback strong{display:block;margin-bottom:3px}
+.quiz-foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 26px}
+.quiz-foot .score{font-family:"IBM Plex Serif",serif;font-size:1.3rem}
+.quiz-foot p{color:var(--muted);font-size:.92rem;flex:1;min-width:200px}
+
+/* job aid */
+.jobaid{background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);padding:40px;max-width:880px}
+.jobaid-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:3px solid var(--navy);padding-bottom:18px;margin-bottom:24px}
+@media (prefers-color-scheme:dark){.jobaid-top{border-color:var(--teal)}}
+.jobaid-top h3{font-family:"IBM Plex Serif",serif;font-weight:500;font-size:1.6rem}
+.jobaid-top .sub{color:var(--muted);font-size:.9rem;margin-top:5px}
+.jobaid-top .doc{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:var(--muted);text-align:right;line-height:1.7}
+.ja-steps{width:100%;border-collapse:collapse;font-size:.93rem}
+.ja-steps th{text-align:left;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:0 14px 10px 0;border-bottom:1px solid var(--line)}
+.ja-steps td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ja-steps td:first-child{font-family:"IBM Plex Mono",monospace;color:var(--teal);width:40px}
+.ja-steps td strong{white-space:nowrap}
+.ja-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:26px}
+.ja-grid h4{margin:0 0 10px;font-size:.82rem;letter-spacing:.07em;text-transform:uppercase}
+.ja-grid ul{margin:0;padding-left:18px;color:var(--muted);font-size:.92rem;display:grid;gap:6px}
+.ja-grid ul strong{color:var(--ink)}
+.jobaid .rule{margin-top:26px;background:var(--amber-soft);border-radius:8px;padding:15px 18px;font-size:.93rem}
+.jobaid-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px;align-items:center}
+.jobaid-actions span{color:var(--muted);font-size:.88rem}
+.btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn-line{border-color:var(--line);color:var(--ink);background:var(--surface)}
+
+/* validation + about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.timeline{display:grid}
+.tl{display:grid;grid-template-columns:104px 1fr;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}
+.tl:last-child{border-bottom:0}
+.tl .when{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--teal);padding-top:3px}
+.tl strong{display:block;font-size:.98rem}
+.tl p{font-size:.92rem;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags span{border:1px solid var(--line);background:var(--surface2);border-radius:999px;padding:5px 13px;font-size:.85rem;font-weight:500}
+.label{font-size:.74rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:24px}
+.label:first-child{margin-top:0}
+
+footer{margin-top:80px;background:var(--navy);color:var(--on-navy)}
+footer .wrap{padding:56px 0 64px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px}
+footer h2{font-family:"IBM Plex Serif",serif;font-weight:500;font-size:clamp(1.6rem,3.4vw,2.2rem);max-width:18ch}
+footer p{color:var(--on-navy-muted);margin-top:14px;max-width:52ch}
+.contact{display:grid;gap:6px;align-content:start}
+.contact a{color:var(--on-navy);text-decoration:none;font-weight:600;display:flex;justify-content:space-between;gap:14px;padding:15px 2px;border-bottom:1px solid rgba(255,255,255,.2);min-height:48px;align-items:center}
+.contact a small{color:var(--on-navy-muted);font-weight:400;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.contact a:hover{color:#7fd1ce}
+.fine{border-top:1px solid rgba(255,255,255,.18)}
+.fine .wrap{padding:18px 0 26px;display:block}
+.fine p{font-size:.82rem;margin:0;max-width:none}
+
+@media (max-width:900px){
+  .case,.two{grid-template-columns:1fr}
+  .objectives{grid-template-columns:repeat(2,1fr)}
+  .player-body{grid-template-columns:1fr}
+  .lessons{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+  .lessons .lab{grid-column:1/-1}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .meta{grid-template-columns:1fr 1fr}
+  .meta div:nth-child(3){border-left:0;padding-left:0}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  section{padding-top:52px}
+  .hero .wrap{padding-top:44px}
+  .objectives,.lessons,.ja-grid{grid-template-columns:1fr}
+  .transfer-head{display:none}
+  .transfer-row{grid-template-columns:1fr;padding:8px 0}
+  .transfer-row>div{padding:8px 20px}
+  .transfer-row .arrow{text-align:left;padding:0 20px;transform:rotate(90deg);width:fit-content}
+  .lesson-pane{padding:26px 22px}
+  .panel,.q,.jobaid{padding:24px 20px}
+  .decisions{padding:4px 20px}
+  .scenario{padding:24px 20px}
+  .flow{grid-template-columns:1fr}
+  .ja-steps td strong{white-space:normal}
+  .tl{grid-template-columns:1fr;gap:4px}
+  nav .links a{padding:8px 7px;font-size:.85rem}
+  .sec-head{grid-template-columns:1fr;gap:6px}
+}
+@media print{
+  nav,.hero-actions,.player-foot,.jobaid-actions,.quiz-foot button{display:none!important}
+  body{background:#fff}
+  section{padding-top:28px}
+  .jobaid{box-shadow:none;break-inside:avoid}
+  .lesson-pane[hidden]{display:block}
+}
+/* Portfolio palette and editorial treatment */
+:root{
+  --bg:#f4efe5;--surface:#fffaf1;--surface2:#e9e0d2;--ink:#211f1a;--muted:#5f5a50;
+  --line:#b8ad9b;--navy:#171714;--navy2:#25241f;--on-navy:#f4efe5;--on-navy-muted:#cbc2b4;
+  --teal:#7a5b2f;--teal-soft:#eee3d1;--amber:#7a5b2f;--amber-soft:#efe0c7;
+  --good:#315c43;--good-soft:#e1ebe3;--bad:#7a3831;--bad-soft:#f0dfdb;--shadow:none;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#171714;--surface:#211f1a;--surface2:#25241f;--ink:#f4efe5;--muted:#cbc2b4;
+    --line:#6e665a;--navy:#171714;--navy2:#25241f;--on-navy:#f4efe5;--on-navy-muted:#cbc2b4;
+    --teal:#d6b98b;--teal-soft:#332d24;--amber:#d6b98b;--amber-soft:#3a3022;
+    --good:#91b39a;--good-soft:#233329;--bad:#d99c94;--bad-soft:#3a2926;--shadow:none;
+  }
+}
+body{font-family:"Source Sans 3",Arial,sans-serif}
+.mono,.sec-head .no,.day,.qn,.when,.fn,.doc,.ln,.count{font-family:"Source Sans 3",Arial,sans-serif!important}
+h1,h2,h3,.hero h1,.sec-head h2,.lesson-pane h3,.quiz-foot .score,.jobaid-top h3,.prompt,footer h2,.brand .mark{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.2;letter-spacing:-.02em;font-weight:650}
+h1,h2,h3,h4,h5,h6{text-wrap:balance;overflow-wrap:break-word}
+.hero h1{font-size:clamp(2rem,4vw,3.3rem);max-width:none}
+.sec-head h2{font-size:clamp(1.55rem,2.6vw,2.2rem)}
+.lesson-pane h3,.jobaid-top h3{font-size:clamp(1.2rem,1.8vw,1.5rem)}
+footer h2{max-width:none;font-size:clamp(1.4rem,2.5vw,2rem)}
+html{scroll-padding-top:5rem}
+@media (max-width:900px){html{scroll-padding-top:9rem}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.hero a:focus-visible,footer a:focus-visible{outline-color:#d6b98b}
+nav{background:var(--bg);backdrop-filter:none}
+.brand .mark,.sample-tag,.sample-tag b,.btn,.panel,.transfer,.obj,.player,.player-bar .fict,
+.lesson-btn,.lesson-btn .ln,.callout,.flow div,.scenario,.q,.opt,.opt .k,.feedback,.quiz-foot,
+.jobaid,.jobaid .rule,.tags span{border-radius:0}
+.hero::after{display:none}
+.check li::before{background:transparent;border-radius:0}
+.sample-tag b,.btn-solid{background:#d6b98b;color:#171714}
+.btn-solid:hover{background:#f4efe5;color:#171714}
+.btn,.pbtn{border-radius:5px;box-shadow:0 3px 8px rgb(0 0 0 / 16%),inset 0 1px 0 rgb(255 255 255 / 20%);transition:background-color .15s,border-color .15s,transform .15s,box-shadow .15s}
+.btn:hover,.pbtn:not(:disabled):hover{transform:translateY(-1px);box-shadow:0 5px 12px rgb(0 0 0 / 22%)}
+.btn:active,.pbtn:not(:disabled):active{transform:translateY(1px);box-shadow:inset 0 2px 4px rgb(0 0 0 / 16%)}
+.btn-solid{border-color:#a98d62}
+.pbtn.primary,.btn-navy{background:#d6b98b;color:#171714;border-color:#a98d62}
+.pbtn.primary:hover,.btn-navy:hover{background:#e6cba3;color:#171714}
+@media (prefers-reduced-motion:reduce){.btn,.pbtn{transition:none}.btn:hover,.pbtn:hover{transform:none}}
+.hero h1 em,.scenario .day{color:#d6b98b}
+.contact a:hover{color:#d6b98b}
+</style>
+</head>
+<body>
+
+<nav aria-label="Page">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">CP</span>Christopher Palasz</a>
+    <div class="links">
+      <a href="#case">Case study</a>
+      <a href="#module">Module</a>
+      <a href="#check">Knowledge check</a>
+      <a href="#jobaid">Job aid</a>
+      <a href="#about">About</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="sample-tag"><b>Work sample</b> Corporate instructional design</span>
+    <h1>Your first week, <em>clearly mapped.</em></h1>
+    <p class="lede">A new-hire onboarding module for a client operations associate: <strong>four short lessons, a scenario-based knowledge check, and a one-page job aid</strong>: built the way I have built onboarding for real faculty: organized by the task in front of you, not by the org chart.</p>
+    <p class="honesty"><strong>What this is, plainly:</strong> a demonstration sample adapted from my faculty onboarding experience for a corporate audience. Northbridge Business Services and its process are fictional. This was not produced for a corporate employer, and no outcome metrics are claimed for it. My experience, skills, and tools below are documented and exact.</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid" href="#module">Click through the module</a>
+      <a class="btn btn-ghost" href="#case">Read the design case</a>
+    </div>
+    <dl class="meta">
+      <div><dt>Audience</dt><dd>New client operations associates, week one</dd></div>
+      <div><dt>Format</dt><dd>Self-paced module + printable job aid</dd></div>
+      <div><dt>Seat time</dt><dd>About 35 minutes, in four sittings</dd></div>
+      <div><dt>Source experience</dt><dd>Faculty Onboarding &amp; Teaching Resource Guide, 2019 · rev. 2026</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+<!-- CASE -->
+<section id="case" class="wrap">
+  <div class="sec-head">
+    <span class="no">01</span>
+    <div>
+      <h2>The case: onboarding fails at the task, not the welcome</h2>
+      <p>Most first weeks are front-loaded with company history and policy sign-offs, then leave the new hire alone with the first real piece of work. This sample inverts that order.</p>
+    </div>
+  </div>
+
+  <div class="case">
+    <div class="panel">
+      <h3>Problem &amp; audience</h3>
+      <p>A new operations associate can recite the values by Wednesday and still not know <strong>what a complete client request looks like, when to stop and escalate, or how to write a handoff a colleague can act on.</strong> Those three gaps produce the rework, the quiet delays, and the “I didn’t want to bother anyone” errors of a first month.</p>
+      <p>The audience is capable but context-free: adults with prior work experience, no knowledge of this company’s systems or standards, and a strong reluctance to ask questions that might look basic. The design has to make the right next step obvious: and make asking feel like part of the job, not an interruption of it.</p>
+      <h3 style="margin-top:26px">Approach</h3>
+      <p>Task analysis first. I listed what the associate actually does in week one, cut everything that can wait until week three, and sequenced what remained as <strong>orient → set up → do one real task end to end → ask well.</strong> Each lesson ends with something done, not something read. Policy appears at the moment it governs a decision: data handling inside the intake step, not in a day-one slide deck.</p>
+    </div>
+
+    <div class="panel decisions" aria-label="Design decisions">
+      <div class="decision"><span class="n">D1</span><div><h3>Organize by task, not topic</h3><p>Checklists are titled with the job (“Before you send”), so the module doubles as a reference the hire returns to in week six.</p></div></div>
+      <div class="decision"><span class="n">D2</span><div><h3>One workflow, taught whole</h3><p>Intake-to-handoff is walked end to end once, at low stakes, before any variation or exception is introduced.</p></div></div>
+      <div class="decision"><span class="n">D3</span><div><h3>Script the hard conversations</h3><p>Manager check-ins and escalations come with exact opening lines. New hires don’t lack judgment; they lack phrasing.</p></div></div>
+      <div class="decision"><span class="n">D4</span><div><h3>Assess decisions, not recall</h3><p>The knowledge check is one unfolding scenario. Every option is plausible; feedback explains the cost of each.</p></div></div>
+      <div class="decision"><span class="n">D5</span><div><h3>Leave something behind</h3><p>The module’s last act is handing over a one-page job aid: because nobody reopens a course mid-task.</p></div></div>
+    </div>
+  </div>
+
+  <div class="transfer" aria-label="How faculty onboarding experience transfers">
+    <div class="transfer-head"><div>What I have actually done</div><div></div><div>What it becomes here</div></div>
+    <div class="transfer-row">
+      <div class="from"><strong>Faculty Onboarding &amp; Teaching Resource Guide</strong>2019, revised 2026: checklists, activity instructions, and classroom prompts organized by teaching task, drawing on input from instructors and students.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="to"><strong>Task-based first-week checklists</strong>The same architecture, re-pointed: checklists by job task, worked instructions, and conversation prompts for a manager instead of a classroom.</div>
+    </div>
+    <div class="transfer-row">
+      <div class="from"><strong>Syllabus Committee Chair, Korea Nazarene University</strong>2017–2019: helped write shared syllabus guidelines and instructions for department faculty.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="to"><strong>Shared standards, written once</strong>One definition of “complete,” one handoff format, one escalation rule: so quality doesn’t depend on who trained you.</div>
+    </div>
+    <div class="transfer-row">
+      <div class="from"><strong>Faculty workshops, Utahloy International School</strong>2020–2023: led workshops on adapting English instruction for multilingual learners.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="to"><strong>Plain language by default</strong>Short sentences, defined jargon, no idiom-dependent instructions: onboarding that works for every reader on the team.</div>
+    </div>
+    <div class="transfer-row">
+      <div class="from"><strong>Canvas course organization, College of Lake County</strong>2025–present: adjunct English composition instructor organizing course materials in Canvas.</div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="to"><strong>LMS-ready structure</strong>Four sequenced lessons with objectives, checks, and a downloadable aid: a shape that drops into an LMS without redesign.</div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section class="wrap" aria-labelledby="obj-h">
+  <div class="sec-head">
+    <span class="no">02</span>
+    <div>
+      <h2 id="obj-h">By Friday, the new hire can…</h2>
+      <p>Five observable outcomes. If a lesson doesn’t serve one of them, it isn’t in week one.</p>
+    </div>
+  </div>
+  <div class="objectives">
+    <div class="obj"><p><strong>Find the right person</strong>Route a question to manager, buddy, IT, or HR without guessing.</p></div>
+    <div class="obj"><p><strong>Work in the systems</strong>Sign in securely and locate the queue, the record, and the template library.</p></div>
+    <div class="obj"><p><strong>Judge “complete”</strong>Check a client request against the five intake criteria.</p></div>
+    <div class="obj"><p><strong>Escalate on time</strong>Recognize the four escalation triggers and act the same day.</p></div>
+    <div class="obj"><p><strong>Hand off cleanly</strong>Write a handoff note a colleague can act on without replying.</p></div>
+  </div>
+</section>
+
+<!-- MODULE -->
+<section id="module" class="wrap">
+  <div class="sec-head">
+    <span class="no">03</span>
+    <div>
+      <h2>The module, as the new hire meets it</h2>
+      <p>Click through the four lessons. Notice what is missing: no company history, no policy marathon, no quiz on the org chart. Those have a place: just not in front of the first real task.</p>
+    </div>
+  </div>
+
+  <div class="player">
+    <div class="player-bar">
+      <span class="co">Northbridge Business Services <span>· Client Operations</span></span>
+      <span class="fict">Fictional company: demonstration content</span>
+    </div>
+    <div class="player-body">
+      <div class="lessons" role="tablist" aria-label="Lessons">
+        <span class="lab">Week one · 4 lessons</span>
+        <button class="lesson-btn" role="tab" aria-selected="true" data-lesson="0"><span class="ln">1</span><span><strong>Start here: people before systems</strong><small>Day 1 · 6 min</small></span></button>
+        <button class="lesson-btn" role="tab" aria-selected="false" data-lesson="1"><span class="ln">2</span><span><strong>Set up once, securely</strong><small>Day 1 · 8 min</small></span></button>
+        <button class="lesson-btn" role="tab" aria-selected="false" data-lesson="2"><span class="ln">3</span><span><strong>Your first request, end to end</strong><small>Days 2–3 · 12 min</small></span></button>
+        <button class="lesson-btn" role="tab" aria-selected="false" data-lesson="3"><span class="ln">4</span><span><strong>Ask well: escalate early</strong><small>Days 4–5 · 9 min</small></span></button>
+      </div>
+
+      <div>
+        <article class="lesson-pane" data-pane="0">
+          <span class="day">LESSON 1 · DAY 1</span>
+          <h3>Start here: people before systems</h3>
+          <p class="goal"><strong>Goal:</strong> never wonder who to ask. Four people cover almost everything in your first month: and asking them is part of the job, not an interruption of it.</p>
+          <ul class="check">
+            <li><div><strong>Your manager: priorities and judgment calls</strong><span>What matters most today, what can wait, and any decision a client will see.</span></div></li>
+            <li><div><strong>Your onboarding buddy: the “basic” questions</strong><span>Where things live, how the team really names files, who likes what in a handoff. No question is too small; that is the role.</span></div></li>
+            <li><div><strong>IT help desk: access and accounts</strong><span>Anything you cannot open, and anything that asks for a password you did not expect.</span></div></li>
+            <li><div><strong>HR: pay, benefits, and time</strong><span>Handled in your HR appointment on day two. You do not need to memorize it today.</span></div></li>
+          </ul>
+          <div class="callout teal"><strong>Your day-one conversation prompt</strong><span class="prompt">“What does a good first week look like to you: and what do new hires usually get stuck on?”</span><br>Ask your manager exactly this. The answer is your real syllabus.</div>
+        </article>
+
+        <article class="lesson-pane" data-pane="1" hidden>
+          <span class="day">LESSON 2 · DAY 1</span>
+          <h3>Set up once, securely</h3>
+          <p class="goal"><strong>Goal:</strong> everything open, nothing shared. Fifteen careful minutes now prevents the locked-account morning everyone else had.</p>
+          <ul class="check">
+            <li><div><strong>Activate your account and multi-factor sign-in</strong><span>Use the invitation from IT. Your password and codes are yours alone: IT will never ask for them.</span></div></li>
+            <li><div><strong>Bookmark three places, not thirty</strong><span>The work queue, the client record system, and the template library. Everything else can wait.</span></div></li>
+            <li><div><strong>Set your signature and status</strong><span>Copy the team template exactly. Clients read consistency as competence.</span></div></li>
+            <li><div><strong>Confirm what you cannot open</strong><span>Missing access is normal on day one. Log it with IT today, not when a deadline finds it.</span></div></li>
+          </ul>
+          <div class="callout"><strong>The one security rule for week one</strong>Client information stays in client systems. Not personal email, not a personal drive, not a photo of a screen: even to “finish it tonight.” If you are unsure whether something is client information, treat it as if it is and ask.</div>
+        </article>
+
+        <article class="lesson-pane" data-pane="2" hidden>
+          <span class="day">LESSON 3 · DAYS 2–3</span>
+          <h3>Your first request, end to end</h3>
+          <p class="goal"><strong>Goal:</strong> one real request, walked whole, with your buddy reviewing before anything reaches a client. Slow is expected. Complete is the standard.</p>
+          <div class="flow" aria-label="Intake to handoff workflow">
+            <div><span class="fn">STEP 1</span><b>Intake</b>Claim the request from the queue so no one duplicates it.</div>
+            <div><span class="fn">STEP 2</span><b>Verify</b>Check the five criteria: who, what, account, deadline, attachments.</div>
+            <div><span class="fn">STEP 3</span><b>Fill the gap</b>Missing item? Ask once, specifically, with a deadline.</div>
+            <div><span class="fn">STEP 4</span><b>Complete</b>Work from the template. Note every decision in the record.</div>
+            <div><span class="fn">STEP 5</span><b>Hand off</b>Status, next step, owner, date. Then release it.</div>
+          </div>
+          <ul class="check">
+            <li><div><strong>“Complete” has five parts: all five, every time</strong><span>Named requester · clear ask · correct account · real deadline · readable attachments. Four out of five is a delay you can see coming.</span></div></li>
+            <li><div><strong>Write in the record, not around it</strong><span>If a decision lives only in your inbox, it does not exist for the colleague covering your day off.</span></div></li>
+            <li><div><strong>Get the buddy review before you send</strong><span>This week only, and it is not a test. It is how the standard gets into your hands.</span></div></li>
+          </ul>
+        </article>
+
+        <article class="lesson-pane" data-pane="3" hidden>
+          <span class="day">LESSON 4 · DAYS 4–5</span>
+          <h3>Ask well: escalate early</h3>
+          <p class="goal"><strong>Goal:</strong> replace “I didn’t want to bother anyone” with a rule. Escalation is not failure; late escalation is the only expensive kind.</p>
+          <ul class="check">
+            <li><div><strong>Escalate the same day when…</strong><span>A deadline will be missed · information conflicts · a client is upset · you are asked to do something outside the process.</span></div></li>
+            <li><div><strong>Bring three things, not just the problem</strong><span>What you know, what you already tried, and what you recommend. Two minutes of structure earns a fast answer.</span></div></li>
+            <li><div><strong>Close the loop in the record</strong><span>Who decided, what they decided, and what happens next: while it is still exact.</span></div></li>
+          </ul>
+          <div class="callout teal"><strong>The escalation opening line</strong><span class="prompt">“I need a decision on this today. Here’s what I know, what I’ve tried, and what I’d recommend.”</span><br>Use it verbatim until it sounds like you.</div>
+          <div class="callout"><strong>Friday, before you log off</strong>Queue reviewed, handoffs written, one question saved for Monday’s check-in. Then take the job aid below: it is the whole week on one page.</div>
+        </article>
+      </div>
+    </div>
+    <div class="player-foot">
+      <button class="pbtn" id="prevBtn" disabled>Previous lesson</button>
+      <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+      <span class="count" id="progCount">Lesson 1 of 4</span>
+      <button class="pbtn primary" id="nextBtn">Next lesson</button>
+    </div>
+  </div>
+</section>
+
+<!-- KNOWLEDGE CHECK -->
+<section id="check" class="wrap">
+  <div class="sec-head">
+    <span class="no">04</span>
+    <div>
+      <h2>Knowledge check: one Thursday, three decisions</h2>
+      <p>No definitions, no trick wording. The scenario tests the judgments week one actually demands, and the feedback teaches: including why the tempting answer costs more than it saves.</p>
+    </div>
+  </div>
+
+  <div class="scenario">
+    <span class="day">THE SCENARIO · THURSDAY, 2:40 P.M.</span>
+    <p>You claim a client request marked <strong>“needed by end of day.”</strong> The ask is clear and the account looks right: but the attachment is unreadable, the requester is a name you don’t recognize, and your manager is in meetings until four. Your buddy is online. What do you do, in what order?</p>
+  </div>
+
+  <div class="quiz" id="quiz">
+    <div class="q" data-q>
+      <span class="qn">DECISION 1 OF 3</span>
+      <h3>The attachment won’t open and the deadline is today. Your first move?</h3>
+      <div class="opts">
+        <button class="opt" data-correct="false" data-fb="Waiting feels polite, but the clock is the problem. By four o’clock the client has lost the afternoon they needed to resend the file: a small, fixable gap becomes a missed deadline."><span class="k">A</span><span>Wait for your manager’s meeting to end, then ask what to do.</span></button>
+        <button class="opt" data-correct="true" data-fb="Exactly the intake rule: four of five criteria is a delay you can see coming. One specific ask, with a time attached, keeps the deadline alive: and noting it in the record means anyone can pick it up."><span class="k">B</span><span>Email the requester now: name the unreadable file, ask for a resend by 3:30, and log it in the record.</span></button>
+        <button class="opt" data-correct="false" data-fb="Initiative is good; guessing at client information is not. Working from an assumption creates rework at best and a wrong-account error at worst. Verify first: that is step two for a reason."><span class="k">C</span><span>Start from last month’s similar request so no time is lost.</span></button>
+      </div>
+      <div class="feedback" role="status"></div>
+    </div>
+
+    <div class="q" data-q>
+      <span class="qn">DECISION 2 OF 3</span>
+      <h3>The requester resends the file: to your personal email, “since the portal was slow.” It contains client account details. Now what?</h3>
+      <div class="opts">
+        <button class="opt" data-correct="false" data-fb="The deadline pressure is real, and this is still the one rule with no week-one exceptions. Client information in a personal account is a data-handling incident, however good the intention."><span class="k">A</span><span>Use it just this once. The deadline matters more than the route it took.</span></button>
+        <button class="opt" data-correct="false" data-fb="Deleting quietly hides a problem the team needs to know about: the client will do it again, and no one will have corrected the route. Surface it; that is what escalation is for."><span class="k">B</span><span>Delete it and say nothing, so no one gets in trouble.</span></button>
+        <button class="opt" data-correct="true" data-fb="Right on both halves: the work stays in client systems, and the buddy (or manager) hears about it the same day. Policy taught at the moment of decision is policy people actually use."><span class="k">C</span><span>Don’t work from it. Ask for the file through the portal, and tell your buddy what happened today.</span></button>
+      </div>
+      <div class="feedback" role="status"></div>
+    </div>
+
+    <div class="q" data-q>
+      <span class="qn">DECISION 3 OF 3</span>
+      <h3>The file arrives properly at 4:50. You can finish the core work, but final review has to wait for a colleague tomorrow. Which handoff note do you leave?</h3>
+      <div class="opts">
+        <button class="opt" data-correct="true" data-fb="Status, next step, owner, date: plus the one fact that saves a repeat mistake. A colleague can act on this without messaging you. That is the whole standard."><span class="k">A</span><span>“Core work complete and in the record. Needs final review: Dana, Friday by 10 a.m. Note: client’s first attachment was unreadable; use the 4:50 portal version.”</span></button>
+        <button class="opt" data-correct="false" data-fb="Friendly, and unusable. No owner, no time, no warning about the bad first file. Every missing element becomes a message tomorrow morning: or an assumption."><span class="k">B</span><span>“Mostly done! Just needs a quick look when someone has a minute. Thanks all!”</span></button>
+        <button class="opt" data-correct="false" data-fb="Skipping review to look fast is the classic first-month trade. The review exists because new eyes catch what tired eyes made. A clean handoff is the faster finish."><span class="k">C</span><span>No note needed: skip the review and send it tonight so it’s fully done.</span></button>
+      </div>
+      <div class="feedback" role="status"></div>
+    </div>
+
+    <div class="quiz-foot">
+      <span class="score" id="score">0 / 3</span>
+      <p id="scoreMsg">Answer all three decisions. In the live module, a missed decision routes the hire back to the two-minute lesson segment that covers it: not to the start of the course.</p>
+      <button class="pbtn" id="resetQuiz">Try again</button>
+    </div>
+  </div>
+</section>
+
+<!-- JOB AID -->
+<section id="jobaid" class="wrap">
+  <div class="sec-head">
+    <span class="no">05</span>
+    <div>
+      <h2>The job aid: the whole week on one page</h2>
+      <p>The artifact that outlives the course. Designed to be printed, pinned, and read mid-task in under thirty seconds.</p>
+    </div>
+  </div>
+
+  <div class="jobaid" id="jobaidCard">
+    <div class="jobaid-top">
+      <div>
+        <h3>Intake → Handoff</h3>
+        <p class="sub">Client Operations · first-week job aid · keep at your desk</p>
+      </div>
+      <p class="doc">NORTHBRIDGE (FICTIONAL)<br>OPS-JA-01 · WEEK ONE</p>
+    </div>
+    <table class="ja-steps">
+      <thead><tr><th>#</th><th>Step</th><th>Done when…</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Intake</strong></td><td>Request claimed in the queue, in your name.</td></tr>
+        <tr><td>2</td><td><strong>Verify</strong></td><td>All five present: requester · clear ask · correct account · real deadline · readable attachments.</td></tr>
+        <tr><td>3</td><td><strong>Fill the gap</strong></td><td>One specific ask sent, with a time, and logged in the record.</td></tr>
+        <tr><td>4</td><td><strong>Complete</strong></td><td>Template used; every decision noted in the record, not the inbox.</td></tr>
+        <tr><td>5</td><td><strong>Hand off</strong></td><td>Status · next step · owner · date. Then release it.</td></tr>
+      </tbody>
+    </table>
+    <div class="ja-grid">
+      <div>
+        <h4>Escalate the same day if…</h4>
+        <ul>
+          <li>A deadline <strong>will</strong> be missed</li>
+          <li>Information <strong>conflicts</strong></li>
+          <li>A client is <strong>upset</strong></li>
+          <li>You’re asked to work <strong>outside the process</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Bring three things</h4>
+        <ul>
+          <li>What you <strong>know</strong></li>
+          <li>What you <strong>tried</strong></li>
+          <li>What you <strong>recommend</strong></li>
+          <li>Opening line: <strong>“I need a decision on this today…”</strong></li>
+        </ul>
+      </div>
+    </div>
+    <p class="rule"><strong>The one security rule:</strong> client information stays in client systems: never personal email, personal drives, or photos of screens. Unsure? Treat it as client information and ask.</p>
+  </div>
+  <div class="jobaid-actions">
+    <button class="btn btn-navy" id="dlBtn">Download the job aid (.txt)</button>
+    <span>Plain text, ready to drop into Word, Google Docs, or an LMS page. The page itself also prints cleanly.</span>
+  </div>
+</section>
+
+<!-- VALIDATION + ABOUT -->
+<section id="about" class="wrap">
+  <div class="sec-head">
+    <span class="no">06</span>
+    <div>
+      <h2>How I’d validate it: and who built it</h2>
+      <p>A sample earns trust by saying what it hasn’t proven yet. No results are claimed for this module; here is the test I would run before anyone relied on it.</p>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="panel">
+      <h3>Validation plan (proposed, not yet run)</h3>
+      <div class="timeline">
+        <div class="tl"><span class="when">STEP 1</span><div><strong>SME accuracy pass</strong><p>Two experienced associates and one manager check every checklist against the real process. Anything they’d say differently gets rewritten in their words.</p></div></div>
+        <div class="tl"><span class="when">STEP 2</span><div><strong>Usability test, think-aloud</strong><p>A few recent hires work the module while narrating. I’m listening for the pause: the sentence read twice is the sentence that gets cut.</p></div></div>
+        <div class="tl"><span class="when">STEP 3</span><div><strong>Pilot with one cohort</strong><p>Watch the first real requests: where do handoffs still draw reply questions? That gap, not a satisfaction score, drives revision one.</p></div></div>
+        <div class="tl"><span class="when">STEP 4</span><div><strong>Revise on a schedule</strong><p>Onboarding decays as process changes. A named owner and a quarterly check: the same discipline that took my faculty guide from 2019 to its 2026 revision.</p></div></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Christopher Palasz</h3>
+      <p>Educator and curriculum professional transitioning into instructional design, whose onboarding work began with faculty teaching in English. The audience changes; the design problem does not.</p>
+      <div class="timeline" style="margin-top:14px">
+        <div class="tl"><span class="when">2025–NOW</span><div><strong>College of Lake County</strong><p>Adjunct English composition instructor; course materials organized in Canvas.</p></div></div>
+        <div class="tl"><span class="when">2020–2023</span><div><strong>Utahloy International School Zengcheng</strong><p>Led faculty workshops on adapting English instruction for multilingual learners.</p></div></div>
+        <div class="tl"><span class="when">2019 · 2026</span><div><strong>Faculty Onboarding &amp; Teaching Resource Guide</strong><p>Checklists, activity instructions, and classroom prompts by teaching task, from instructor and student input.</p></div></div>
+        <div class="tl"><span class="when">2017–2019</span><div><strong>Korea Nazarene University</strong><p>English Department Syllabus Committee Chair; shared syllabus guidelines and faculty instructions.</p></div></div>
+      </div>
+      <p class="label">Skills</p>
+      <div class="tags"><span>Job aids</span><span>Task analysis</span><span>Instructional editing</span><span>Faculty training</span><span>Usability testing</span><span>AI-assisted prototyping</span></div>
+      <p class="label">Tools: the honest list</p>
+      <div class="tags"><span>Canvas LMS</span><span>Google Sites</span><span>Google Workspace</span><span>Microsoft Word</span><span>PowerPoint</span><span>Canva</span></div>
+      <p style="margin-top:14px;font-size:.92rem">No Storyline, Rise, or Captivate claimed. This prototype was built with AI-assisted prototyping; the instructional architecture: objectives, sequence, scenario, job aid: is the part that transfers to any authoring tool.</p>
+      <p class="label">Education</p>
+      <p style="font-size:.94rem;margin-top:8px"><strong>M.A. English</strong> (Rhetoric, Writing, and Digital Media Studies), Northern Arizona University, 2020<br><strong>B.A. Liberal Arts &amp; Sciences</strong> (Rhetoric, Professional Writing), University of Illinois at Urbana-Champaign, 2006<br>Illinois Professional Educator License</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>New hires don’t need more information. They need the next step.</h2>
+      <p>If your team’s first week could use that treatment: task analysis, checklists people keep, and a job aid that outlives the course: I’d like to talk.</p>
+    </div>
+    <div class="contact">
+      <a href="mailto:mrcpalasz@gmail.com"><span>mrcpalasz@gmail.com</span><small>Email</small></a>
+      <a href="/#work"><span>Back to selected work</span><small>Portfolio</small></a>
+    </div>
+  </div>
+  <div class="fine"><div class="wrap"><p>Work sample by Christopher Palasz, adapted from his faculty onboarding experience for a corporate audience. Northbridge Business Services is fictional; this module was not produced for a corporate employer and no outcome metrics are claimed.</p></div></div>
+</footer>
+
+<script>
+(function(){
+  // ---- module player ----
+  var btns=[].slice.call(document.querySelectorAll('.lesson-btn'));
+  var panes=[].slice.call(document.querySelectorAll('.lesson-pane'));
+  var prev=document.getElementById('prevBtn'), next=document.getElementById('nextBtn');
+  var bar=document.getElementById('progBar'), count=document.getElementById('progCount');
+  var cur=0;
+  function show(i){
+    cur=Math.max(0,Math.min(panes.length-1,i));
+    panes.forEach(function(p,j){p.hidden=j!==cur;});
+    btns.forEach(function(b,j){b.setAttribute('aria-selected', j===cur ? 'true':'false');});
+    bar.style.width=((cur+1)/panes.length*100)+'%';
+    count.textContent='Lesson '+(cur+1)+' of '+panes.length;
+    prev.disabled=cur===0;
+    next.textContent=cur===panes.length-1 ? 'Go to the knowledge check' : 'Next lesson';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.lesson);});});
+  prev.addEventListener('click',function(){show(cur-1);});
+  next.addEventListener('click',function(){
+    if(cur===panes.length-1){document.getElementById('check').scrollIntoView({behavior:'smooth'});}
+    else show(cur+1);
+  });
+  show(0);
+
+  // ---- knowledge check ----
+  var questions=[].slice.call(document.querySelectorAll('[data-q]'));
+  var scoreEl=document.getElementById('score'), msg=document.getElementById('scoreMsg');
+  var defaultMsg=msg.textContent;
+  function update(){
+    var answered=0, correct=0;
+    questions.forEach(function(q){
+      if(q.dataset.done){answered++; if(q.dataset.right==='1') correct++;}
+    });
+    scoreEl.textContent=correct+' / 3';
+    if(answered===3){
+      msg.textContent = correct===3
+        ? 'All three. That Thursday ends with a complete record, a clean handoff, and a client who never felt the wobble. This is what week one is for.'
+        : correct===2
+        ? 'Two of three: a normal first Thursday. In the live module the missed decision routes you to the two-minute segment that covers it, then back to the scenario.'
+        : 'A rough Thursday, and exactly why the scenario exists: these are cheaper to get wrong here than with a real client. Read the feedback, then try again.';
+    } else {
+      msg.textContent=defaultMsg;
+    }
+  }
+  questions.forEach(function(q){
+    var opts=[].slice.call(q.querySelectorAll('.opt'));
+    var fb=q.querySelector('.feedback');
+    opts.forEach(function(o){
+      o.addEventListener('click',function(){
+        if(q.dataset.done) return;
+        q.dataset.done='1';
+        var right=o.dataset.correct==='true';
+        q.dataset.right=right?'1':'0';
+        opts.forEach(function(x){
+          x.disabled=true;
+          if(x.dataset.correct==='true') x.classList.add('correct');
+        });
+        if(!right) o.classList.add('wrong');
+        fb.className='feedback show '+(right?'good':'bad');
+        fb.innerHTML='<strong>'+(right?'That’s the move.':'Tempting: and costly.')+'</strong>'+o.dataset.fb;
+        update();
+      });
+    });
+  });
+  document.getElementById('resetQuiz').addEventListener('click',function(){
+    questions.forEach(function(q){
+      delete q.dataset.done; delete q.dataset.right;
+      q.querySelectorAll('.opt').forEach(function(o){o.disabled=false;o.classList.remove('correct','wrong');});
+      var fb=q.querySelector('.feedback'); fb.className='feedback'; fb.innerHTML='';
+    });
+    update();
+    document.getElementById('check').scrollIntoView({behavior:'smooth'});
+  });
+
+  // ---- job aid download ----
+  document.getElementById('dlBtn').addEventListener('click',function(){
+    var text=[
+      'INTAKE -> HANDOFF',
+      'Client Operations - first-week job aid (OPS-JA-01)',
+      'Northbridge Business Services is fictional; demonstration content',
+      'from a work sample by Christopher Palasz.',
+      '',
+      'THE FIVE STEPS - done when...',
+      '1. Intake      Request claimed in the queue, in your name.',
+      '2. Verify      All five present: requester, clear ask, correct',
+      '               account, real deadline, readable attachments.',
+      '3. Fill the gap  One specific ask sent, with a time, logged in',
+      '               the record.',
+      '4. Complete    Template used; every decision noted in the record,',
+      '               not the inbox.',
+      '5. Hand off    Status, next step, owner, date. Then release it.',
+      '',
+      'ESCALATE THE SAME DAY IF...',
+      '- A deadline will be missed',
+      '- Information conflicts',
+      '- A client is upset',
+      "- You're asked to work outside the process",
+      '',
+      'BRING THREE THINGS',
+      '- What you know',
+      '- What you tried',
+      '- What you recommend',
+      'Opening line: "I need a decision on this today..."',
+      '',
+      'THE ONE SECURITY RULE',
+      'Client information stays in client systems - never personal',
+      'email, personal drives, or photos of screens. Unsure? Treat it',
+      'as client information and ask.',
+      ''
+    ].join('\n');
+    var blob=new Blob([text],{type:'text/plain'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='intake-to-handoff-job-aid.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  });
+})();
+</script>
+</body>
+</html>
